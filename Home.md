@@ -12,6 +12,10 @@ Welcome to the TempleManager wiki!
 
 # Deployment
 
+## 部署流程
+1. python database/setup_db.py 
+2. python database/init_data.py
+
 # Knownissue
 
 # Changelog
