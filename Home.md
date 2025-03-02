@@ -16,7 +16,7 @@ Welcome to the TempleManager wiki!
 
 # Changelog
 
-## **[0.0.1] - 2025-03-01**
+## **[0.1.0] - 2025-03-01**
 專案初始化，第一個 Alpha 版本
 ### 主要功能開發
 - 登入頁面
