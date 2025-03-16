@@ -8,6 +8,7 @@ Welcome to the TempleManager wiki!
 
 # Features
 
+- [feature/income-management](https://github.com/KarenKaoK/TempleManager/wiki/Feature-income%E2%80%90management)
 - [feature/login-system](https://github.com/KarenKaoK/TempleManager/wiki/Feature-login%E2%80%90system)
 
 # Testing
