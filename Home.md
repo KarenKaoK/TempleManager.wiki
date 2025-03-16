@@ -8,6 +8,8 @@ Welcome to the TempleManager wiki!
 
 # Features
 
+- 支出管理 [feature/expense-management](https://github.com/KarenKaoK/TempleManager/wiki/Feature-expense%E2%80%90management)
+
 - 收入管理 [feature/income-management](https://github.com/KarenKaoK/TempleManager/wiki/Feature-income%E2%80%90management)
 - 使用者登入功能[feature/login-system](https://github.com/KarenKaoK/TempleManager/wiki/Feature-login%E2%80%90system)
 
