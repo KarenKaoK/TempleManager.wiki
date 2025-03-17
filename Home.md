@@ -25,6 +25,11 @@ Welcome to the TempleManager wiki!
 
 # Changelog
 
+## **[0.1.2] - 2025-03-17**
+
+- 合併 `feature/login-system`、`feature/income-management`、`feature/expense-management` 到 `dev`
+- 進行 `dev` 整合測試，確保所有功能能夠正常運作
+
 ## **[0.1.1] - 2025-03-02**
 
 進行專案重構，提升可維護性與測試覆蓋率
